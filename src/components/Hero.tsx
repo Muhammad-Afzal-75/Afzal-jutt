@@ -1,12 +1,12 @@
 "use client";
 import Image from "next/image";
-import portimage from "../../public/bg copy.png";
+import portimage from "../../public/af.png";
 import { ArrowDownTrayIcon } from "@heroicons/react/24/solid";
 import { useState, useEffect } from "react";
 import { FaMoon, FaSun } from "react-icons/fa";
 
-const typingTexts = ["Frontend Web Developer", "Frontend Developer"];
-const nameText = "Sadia Khan";
+const typingTexts = ["MERN Stack  Developer", "MERN Stack Developer"];
+const nameText = "Muhammad Afzal";
 
 export default function HeroSection() {
   const [darkMode, setDarkMode] = useState(true);
@@ -82,12 +82,12 @@ export default function HeroSection() {
             {displayText}
             <span className="border-r-2 border-purple-400 animate-blink ml-1" />
           </h2>
-          <h1 className="text-5xl sm:text-6xl md:text-7xl font-extrabold mt-4 leading-tight min-h-[90px]">
+          <h1 className="text-5xl sm:text-6xl md:text-5xl font-extrabold mt-4 leading-tight min-h-[90px]">
             {displayName}
             <span className="border-r-2 border-purple-400 animate-blink ml-1" />
           </h1>
-          <p className="mt-6 max-w-md text-base md:text-lg opacity-90 leading-relaxed">
-            I’m a Frontend Web Developer and I work remotely. I specialize in crafting modern, responsive, and high-performance user interfaces using technologies like <strong>HTML | CSS | React | Next.js | Tailwind CSS | TypeScript | JavaScript | Python</strong>.
+          <p className="mt-2 max-w-md text-base md:text-lg opacity-90 leading-relaxed">
+           I am a passionate MERN Stack Developer, specializing in building modern, responsive, and high-performance web applications using MongoDB, Express.js, React, and Node.js. I focus on writing clean and efficient code while delivering user-friendly solutions that combine functionality with great design.
           </p>
 
           <div className="mt-10 flex flex-col md:flex-row gap-5 justify-center md:justify-start">
@@ -95,7 +95,7 @@ export default function HeroSection() {
               HIRE ME →
             </button>
 <a
-  href="/SadiaKhanResume.pdf"
+  href="/afzal-resume.pdf"
   download
   target="_blank"
   rel="noopener noreferrer"
@@ -171,7 +171,7 @@ export default function HeroSection() {
         {/* Floating download icon */}
         <div className="absolute right-4 bottom-10 md:right-16 md:bottom-16 z-20 animate-bounce">
   <a
-    href="/Sadia_Resume.pdf"
+    href="/afzal-resume.pdf"
     download
     target="_blank"
     rel="noopener noreferrer"

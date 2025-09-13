@@ -4,8 +4,8 @@ import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
-import Aesthetic from "../../public/Aesthetic Clinic.avif";
-import Dynamic_Blog from "../../public/Dynamic Blog.avif";
+import Aesthetic from "../../public/realtime.png";
+import Dynamic_Blog from "../../public/bookstoreapp.png";
 import E_Commerce from "../../public/E-Commerce Store.avif";
 import Portfolio from "../../public/Tailwind Portfolio.avif";
 import Resume_Generator from "../../public/Resume Generator.avif";
@@ -16,16 +16,16 @@ import Resume_Website from "../../public/Resume Website.avif";
 
 const projects = [
   {
-    title: "Aesthetic Clinic Website",
+    title: "Real-Time Chat App",
     description: "A modern clinic website with animations, services, appointments, and a 3D hero section built with React and Next.js.",
     image: Aesthetic,
-    link: "https://aesthetic-clinic-website.vercel.app/",
+    link: "https://chat-application-backend-9rj3.onrender.com",
   },
   {
-    title: "Dynamic Blog",
+    title: "Book Store App",
     description: "A blog platform using dynamic routing, Markdown support, and dark mode with Next.js.",
     image: Dynamic_Blog,
-    link: "https://dynamic-blog-milestone-03.vercel.app/",
+    link: "https://book-store-app-e82w.onrender.com",
   },
   {
     title: "E-Commerce Store",

@@ -24,7 +24,7 @@ export default function Navbar() {
       <div className="flex justify-between items-center">
         {/* Logo */}
         <div className="text-4xl font-extrabold tracking-wide">
-          <span className="text-purple-500">S</span>adia <span className="text-pink-500">K</span>han
+          <span className="text-purple-500">M</span>uhammad <span className="text-pink-500">A</span>fzal
         </div>
 
         {/* Desktop Menu */}

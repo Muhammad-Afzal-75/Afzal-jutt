@@ -24,7 +24,7 @@ const skills = [
     icon: <FaCss3Alt size={40} />,
   },
   {
-    name: "JS + TS",
+    name: "JS ",
     value: 75,
     colorHex: ["#facc15", "#ca8a04"],
     icon: <FaJs size={40} />,
@@ -36,7 +36,7 @@ const skills = [
     icon: <FaReact size={40} />,
   },
   {
-    name: "Next.js",
+    name: "Redux toolkit",
     value: 90,
     colorHex: ["#6b7280", "#ffffff"],
     icon: <SiNextdotjs size={40} />,
@@ -48,13 +48,13 @@ const skills = [
     icon: <FaNodeJs size={40} />,
   },
   {
-    name: "Python",
+    name: "Mongodb",
     value: 80,
     colorHex: ["#fde68a", "#60a5fa"],
     icon: <FaPython size={40} />,
   },
   {
-    name: "Pursing Agentic AI",
+    name: "Express",
     value: 85,
     colorHex: ["#ec4899", "#a21caf"],
     icon: <BsStars size={40} />,

@@ -20,11 +20,11 @@ export default function About() {
     { name: 'HTML', icon: <FaHtml5 size={24} />, },
     { name: 'CSS', icon: <FaCss3Alt size={24} /> },
     { name: 'JavaScript', icon: <FaJs size={24} /> },
-    { name: 'TypeScript', icon: <FaShieldAlt size={24} /> },
+    { name: 'Tailwindcss', icon: <FaShieldAlt size={24} /> },
     { name: 'React', icon: <FaReact size={24} /> },
     { name: 'Next.js', icon: <FaNodeJs size={24} />},
-    { name: 'Backend (Python)', icon: <FaPython size={24} /> },
-    { name: 'Pursuing Agentic AI', icon: <FaBrain size={24} /> },
+    { name: 'Backend (Mongodb)', icon: <FaPython size={24} /> },
+    { name: 'Redux toolkit', icon: <FaBrain size={24} /> },
   ];
 
   return (
@@ -40,8 +40,12 @@ export default function About() {
 
           <h2 className="text-3xl font-bold mb-6 text-white relative z-10 head_fonts">About Me</h2>
           <p className="mb-6 text-white">
-            I'm a UI/UX designer and frontend developer passionate about creating intuitive digital experiences. I focus on mastering the fundamentals of great design and development, blending beauty, functionality, and performance. I work with tools and technologies like Figma, and code with HTML, CSS, JavaScript, TypeScript, React, Next.js, and Python for backend. Currently, I am pursuing expertise in Magnetic AI.
-          </p>
+I’m a MERN Stack Developer passionate about building modern, scalable, and high-performance web applications.
+ I specialize in crafting seamless digital experiences by combining clean UI/UX with robust backend logic.
+  My skillset includes working with MongoDB, Express.js, React, and Node.js, along with tools like Git,
+   Tailwind CSS, and TypeScript to deliver efficient and maintainable solutions. I enjoy transforming ideas
+    into functional products that balance design, functionality, and performance. Currently, 
+I am enhancing my expertise by exploring AI-driven development and advanced system architectures.          </p>
           
            <div className="absolute top-40 left-60 w-32 h-32 rounded-full bg-orange-500 opacity-20 blur-2xl animate-pulse pointer-events-none z-0"></div>
             <div className="absolute top-110 left-2 w-32 h-32 rounded-full bg-orange-500 opacity-20 blur-2xl animate-pulse pointer-events-none z-0"></div>

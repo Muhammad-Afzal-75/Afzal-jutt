@@ -98,7 +98,7 @@ export default function Footer() {
             <form onSubmit={handleSubmit} className="flex gap-2 mb-4">
               <input
                 type="email"
-                placeholder="sadiakham985@gmail.com"
+                placeholder="afzalofficial.dev@gmail.com"
                 className="bg-gray-800 text-white px-4 py-2 rounded-lg focus:outline-none focus:ring-1 focus:ring-orange-400 w-full"
                 required
               />
@@ -116,17 +116,17 @@ export default function Footer() {
               whileInView="visible"
               viewport={{ once: true }}
             >
-               <a href="https://www.linkedin.com/in/sadiakhn/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
+               <a href="https://www.linkedin.com/in/muhammad-afzal-818636311/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
                 <FaLinkedin size={24} />
               </a>
               
-              <a href="https://www.instagram.com/sadiakhan9433/?next=%2F&hl=en" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
+              <a href="https://www.instagram.com/coding_l8vee?igsh=MXFpa3IwYjVib3ltdQ==" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
                 <FaInstagram size={24} />
               </a>
-              <a href="https://www.facebook.com/profile.php?id=61557371273415" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
+              <a href="https://www.facebook.com/share/19iUC6fGpV/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
                 <FaFacebook size={24} />
               </a>
-               <a href="https://wa.me/923158569811" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
+               <a href="https://wa.me/92307070173" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-orange-400 transition-colors duration-300">
                 <FaWhatsapp size={24} />
               </a>
           
@@ -143,7 +143,7 @@ export default function Footer() {
           viewport={{ once: true }}
         >
           <p className="text-gray-500 text-center md:text-left">
-            All rights are reserved - Developed by Sadia Khan • <a href="tel:+8801704457298" className="hover:text-orange-400 transition-colors duration-300">03158569811</a> • <a href="sadiakham985@gmail.com" className="hover:text-orange-400 transition-colors duration-300">sadiakham985@gmail.com</a>
+            All rights are reserved - Developed by Afzal Jutt • <a href="tel:+8801704457298" className="hover:text-orange-400 transition-colors duration-300">03070701703</a> • <a href="sadiakham985@gmail.com" className="hover:text-orange-400 transition-colors duration-300">afzalofficial.dev@gmail.com</a>
           </p>
         </motion.div>
 
